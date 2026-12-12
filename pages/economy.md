@@ -26,7 +26,7 @@ Outposts have NPC shops that buy and sell goods. What they buy rotates, and some
 
 ## Auction house
 
-An auction house for player-to-player trade is coming. Factory owners can sell guns and ammo to fighters, and fishermen and farmers can sell to kitchens.
+An auction house for player-to-player trade is coming.
 
 ## Fish market
 
