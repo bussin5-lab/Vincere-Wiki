@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vincere Wiki</title>
+<meta name="claude:search" content="The Vincere Minecraft server wiki: rules, economy, crops and farming, fishing, storms, food and medicine, Industry machines and production lines, guns, attachments, armour, explosives, artillery and fortifications. A documentation site in the style of GitBook with a sidebar, search and page outline.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16171a);--side:light-dark(#f7f7f5,#1c1d21);--ink:light-dark(#1d1f23,#e9eaec);--mute:light-dark(#646a73,#9ba1a9);--line:light-dark(#e6e6e3,#2c2e33);--acc:light-dark(#4f5a36,#a9b97c);--acc2:light-dark(#eef1e6,#262b1d);--warn:light-dark(#fff6e0,#2e2715);--warnb:light-dark(#e8b84a,#a8822a);--code:light-dark(#f2f2ef,#24262b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--acc);text-underline-offset:3px}
+code,kbd{font:500 .86em 'JetBrains Mono',ui-monospace,monospace;background:var(--code);border:1px solid var(--line);border-radius:5px;padding:.05em .4em;overflow-wrap:anywhere}
+kbd{border-bottom-width:2px}
+html{scroll-padding-top:80px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{position:sticky;top:0;z-index:5;height:60px;display:flex;align-items:center;gap:14px;padding:0 20px;background:var(--bg);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;color:var(--ink);text-decoration:none}
+.logo svg{width:28px;height:28px}
+header .sp{flex:1}
+#menu{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:8px;background:none;color:var(--ink);font-size:20px}
+#q{width:min(320px,40vw);height:40px;border:1px solid var(--line);border-radius:8px;background:var(--side);color:var(--ink);padding:0 12px;font:16px Inter,sans-serif}
+#q:focus,#menu:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.wrap{display:grid;grid-template-columns:270px minmax(0,1fr) 220px;max-width:1440px;margin:0 auto}
+nav.side{position:sticky;top:60px;height:calc(100vh - 60px);overflow:auto;padding:22px 14px 40px;border-right:1px solid var(--line);background:var(--side)}
+.ng{margin-bottom:18px}.nh{font-size:12.5px;font-weight:600;color:var(--mute);padding:0 10px 6px}
+nav.side a{display:block;padding:6px 10px;border-radius:6px;color:var(--ink);text-decoration:none;font-size:14.5px}
+nav.side a:hover{background:var(--line)}nav.side a.on{background:var(--acc2);color:var(--acc);font-weight:600}
+nav.side a.hide{display:none}
+main h1{margin-bottom:22px}main{padding:36px clamp(16px,4vw,56px) 80px;max-width:860px;width:100%;justify-self:center}
+.crumb{font-size:13.5px;color:var(--acc);font-weight:600;margin-bottom:6px}
+h1{font-size:clamp(32px,5vw,42px);line-height:1.1;margin:0 0 10px;letter-spacing:-.01em}
+.lead{color:var(--mute);font-size:18px;margin:0 0 28px}
+h2{font-size:24px;line-height:1.25;margin:38px 0 10px;padding-top:6px}
+h3{font-size:19px;margin:28px 0 8px}
+main p,main li{max-width:70ch}
+main ul,main ol{padding-left:1.3em}main li{margin:4px 0}
+.tw{overflow-x:auto;margin:14px 0 18px;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:14.5px}
+th{text-align:left;font-weight:600;background:var(--side);border-bottom:1px solid var(--line);padding:9px 12px;white-space:nowrap}
+td{padding:9px 12px;border-top:1px solid var(--line);vertical-align:top}
+tr:first-child td{border-top:0}
+blockquote,.hint{margin:16px 0;border:1px solid var(--line);border-left:4px solid var(--acc);background:var(--acc2);border-radius:8px;padding:2px 16px;margin:16px 0}
+blockquote.warn,.hint.warn{border-left-color:var(--warnb);background:var(--warn)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0}
+.card{border:1px solid var(--line);border-radius:10px;padding:12px 14px}.card span{display:block;font-size:13px;color:var(--mute)}.card b{font-size:18px}
+.steps{counter-reset:s;list-style:none;padding:0}.steps li{counter-increment:s;position:relative;padding-left:44px;margin:12px 0}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--acc);color:var(--bg);font-weight:700;display:grid;place-items:center;font-size:14px}
+.rar{font-weight:600;font-size:13px;padding:1px 8px;border-radius:99px;white-space:nowrap}
+.rar.common{background:light-dark(#eceeef,#2b2d31);color:var(--mute)}.rar.uncommon{background:light-dark(#e3f3e3,#1d2e1d);color:light-dark(#2f7d32,#8fd18f)}
+.rar.rare{background:light-dark(#e2ecfb,#1b2638);color:light-dark(#2a5fb8,#8fb4f0)}.rar.trophy{background:light-dark(#f2e5fb,#2a1d34);color:light-dark(#8a3fc0,#cf9cf2)}
+.rar.legendary{background:light-dark(#fff1d6,#33270f);color:light-dark(#a86a00,#f0c060)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:18px 0}
+figure{margin:0}.ph{aspect-ratio:4/3;border:1px dashed var(--line);border-radius:10px;display:grid;place-items:center;color:var(--mute);background:var(--side)}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:6px;text-align:center}
+.pn{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:56px}
+.pn a{border:1px solid var(--line);border-radius:10px;padding:14px 16px;text-decoration:none;color:var(--ink)}
+.pn a:hover{border-color:var(--acc)}.pn span{display:block;font-size:13px;color:var(--mute)}.pn b{color:var(--acc)}.pn .nx{text-align:right;grid-column:2}
+aside.toc{position:sticky;top:60px;height:calc(100vh - 60px);overflow:auto;padding:36px 16px;font-size:13.5px}
+aside.toc .t{font-weight:600;margin-bottom:8px}aside.toc a{display:block;color:var(--mute);text-decoration:none;padding:4px 0 4px 10px;border-left:2px solid var(--line)}
+aside.toc a.on{color:var(--acc);border-left-color:var(--acc)}
+#none{display:none;color:var(--mute);padding:0 10px;font-size:14px}
+footer{color:var(--mute);font-size:13px;margin-top:40px;border-top:1px solid var(--line);padding-top:16px}
+@media(max-width:1180px){.wrap{grid-template-columns:260px minmax(0,1fr)}aside.toc{display:none}}
+@media(max-width:820px){.wrap{display:block}#menu{display:block}nav.side{position:fixed;inset:60px 0 0 0;height:auto;z-index:4;display:none;border:0}body.open nav.side{display:block}#q{width:100%}.logo span{display:none}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-top:1px solid var(--line)}.stack tr:first-child{border-top:0}.stack td{display:flow-root;border:0;padding:3px 12px;padding-inline-start:calc(8em + 12px);text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute);font-weight:600}.stack td:empty{display:none}}
+main img{max-width:100%;border-radius:10px;border:1px solid var(--line);display:block}
+main hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+main em:only-child{display:block;text-align:center;color:var(--mute);font-size:14px;font-style:normal}
+</style>
+<header>
+<button id="menu" aria-label="Menu">&#9776;</button>
+<a class="logo" href="#home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2 29 9v14L16 30 3 23V9z" fill="var(--acc)"/><path d="M10 10l6 13 6-13" fill="none" stroke="var(--bg)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></svg><span>Vincere Wiki</span></a>
+<div class="sp"></div>
+<input id="q" type="search" placeholder="Search the wiki" aria-label="Search the wiki">
+</header>
+<div class="wrap">
+<nav class="side" id="side"><div id="navl">Loading...</div><div id="none">No pages match.</div></nav>
+<main id="main"><div class="crumb" id="crumb"></div><div id="body"></div><div class="pn" id="pn"></div><footer>Vincere · Season 2</footer></main>
+<aside class="toc" id="toc"></aside>
+</div>
+<script>
+{
+
+// A small Markdown renderer: headings, paragraphs, lists, tables, quotes, rules, images, links, bold, italic,
+// code, line breaks (a \ at the end of a line) and plain HTML blocks.
+const marked={parse(src){
+  const esc=s=>s.replace(/&(?!#?\w+;)/g,'&amp;').replace(/<(?!\/?(kbd|span|b|strong|em|i|code|a|br|u|sup|sub)\b)/g,'&lt;');
+  const inline=s=>{const codes=[];s=s.replace(/`([^`]+)`/g,(m,c)=>{codes.push(c.replace(/\\\|/g,'|').replace(/&/g,'&amp;').replace(/</g,'&lt;'));return '\u0000'+(codes.length-1)+'\u0000'});
+    s=esc(s).replace(/!\[([^\]]*)\]\(([^)\s]+)\)/g,'<img alt="$1" src="$2" loading="lazy">')
+     .replace(/\[([^\]]+)\]\(([^)\s]+)\)/g,'<a href="$2">$1</a>')
+     .replace(/\*\*([^*]+?)\*\*/g,'<strong>$1</strong>').replace(/__([^_]+?)__/g,'<strong>$1</strong>')
+     .replace(/(^|[^*\w])\*([^*\n]+?)\*(?!\*)/g,'$1<em>$2</em>').replace(/(^|\W)_([^_\n]+?)_(?=\W|$)/g,'$1<em>$2</em>')
+     .replace(/~~([^~]+)~~/g,'<del>$1</del>').replace(/\\\n/g,'<br>').replace(/\\$/gm,'<br>').replace(/\\([\\`*_{}\[\]()#+\-.!|>])/g,'$1');
+    return s.replace(/\u0000(\d+)\u0000/g,(m,i)=>'<code>'+codes[i]+'</code>')};
+  const L=src.replace(/\r/g,'').split('\n'); let i=0,out='';
+  const cells=l=>{const r=[];let cur='',code=false;l=l.trim().replace(/^\||\|$/g,'');for(let k=0;k<l.length;k++){const c=l[k];if(c==='\\'&&l[k+1]==='|'){cur+='\\|';k++;continue}if(c==='`')code=!code;if(c==='|'&&!code){r.push(cur.trim());cur=''}else cur+=c}r.push(cur.trim());return r};
+  while(i<L.length){
+    let l=L[i];
+    if(!l.trim()){i++;continue}
+    let m;
+    if(m=l.match(/^(#{1,6})\s+(.*)$/)){const n=m[1].length;out+=`<h${n}>${inline(m[2].trim())}</h${n}>`;i++;continue}
+    if(/^\s*(-{3,}|\*{3,}|_{3,})\s*$/.test(l)){out+='<hr>';i++;continue}
+    if(/^\s*<(table|div|figure|ul|ol|p|details|h\d)/i.test(l)){let b=[];while(i<L.length&&L[i].trim()){b.push(L[i]);i++}out+=b.join('\n');continue}
+    if(/^\s*>/.test(l)){let b=[];while(i<L.length&&/^\s*>/.test(L[i])){b.push(L[i].replace(/^\s*>\s?/,''));i++}out+='<blockquote>'+marked.parse(b.join('\n'))+'</blockquote>';continue}
+    if(/^\s*\|/.test(l)&&i+1<L.length&&/^\s*\|?\s*:?-{3,}/.test(L[i+1])){const h=cells(l);i+=2;let rows=[];while(i<L.length&&/^\s*\|/.test(L[i])){rows.push(cells(L[i]));i++}
+      out+='<table><thead><tr>'+h.map(c=>'<th>'+inline(c)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(c=>'<td>'+inline(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table>';continue}
+    if(m=l.match(/^(\s*)([-*+]|\d+[.)])\s+/)){const ord=/\d/.test(m[2]);const base=m[1].length;let items=[];
+      while(i<L.length){const x=L[i].match(/^(\s*)([-*+]|\d+[.)])\s+(.*)$/);
+        if(x&&x[1].length<=base){items.push([x[3]]);i++;continue}
+        if(L[i].trim()&&/^\s+/.test(L[i])&&items.length){items[items.length-1].push(L[i].replace(/^\s{2,4}/,''));i++;continue}
+        break}
+      out+=(ord?'<ol>':'<ul>')+items.map(it=>{const first=inline(it[0]);const rest=it.slice(1).join('\n');return '<li>'+first+(rest.trim()?marked.parse(rest):'')+'</li>'}).join('')+(ord?'</ol>':'</ul>');continue}
+    let b=[];while(i<L.length&&L[i].trim()&&!/^(#{1,6}\s|\s*>|\s*\||\s*([-*+]|\d+[.)])\s|\s*(-{3,}|\*{3,})\s*$)/.test(L[i])){b.push(L[i]);i++}
+    if(!b.length){b.push(L[i]);i++}
+    out+='<p>'+inline(b.join('\n'))+'</p>';
+  }
+  return out;
+}};
+// Pages: pages.json lists them (sidebar order and groups); each page's text is pages/<id>.md (Markdown).
+const $=s=>document.querySelector(s), byId={}; let P=[], cur=null;
+const slug=s=>s.toLowerCase().replace(/<[^>]+>/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true});
+function render(p, md){
+  const d=document.createElement('div'); d.innerHTML=marked.parse(md,{gfm:true,breaks:false});
+  const used=new Set();
+  d.querySelectorAll('h2,h3').forEach(h=>{if(h.id)return;let s=slug(h.textContent)||'section',x=s,n=2;while(used.has(x))x=s+'-'+n++;used.add(x);h.id=x});
+  d.querySelectorAll('table').forEach(t=>{t.classList.add('stack');const w=document.createElement('div');w.className='tw';t.replaceWith(w);w.appendChild(t)});
+  d.querySelectorAll('blockquote').forEach(b=>{if(/draft/i.test(b.textContent))b.classList.add('warn')});
+  const h1=d.querySelector('h1'); p.title=h1?h1.textContent:p.title;
+  p.html=d.innerHTML; p.text=d.textContent.toLowerCase();
+}
+function show(){
+  if(!P.length)return;
+  let h=decodeURIComponent(location.hash.slice(1)), p=byId[h], anchor=null;
+  if(!p&&cur&&cur.html.includes('id="'+h+'"')){const el=document.getElementById(h);if(el){el.scrollIntoView();spy();return}}
+  if(!p){for(const x of P){if(x.html.includes('id="'+h+'"')){p=x;anchor=h;break}} if(!p)p=P[0];}
+  cur=p;
+  $('#crumb').textContent=p.group; $('#body').innerHTML=p.html; document.title=p.title+' · Vincere Wiki';
+  document.querySelectorAll('nav.side a').forEach(a=>a.classList.toggle('on',a.dataset.id===p.id));
+  const prev=P[p.i-1], next=P[p.i+1], esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  $('#pn').innerHTML=(prev?`<a href="#${prev.id}"><span>Previous</span><b>${esc(prev.title)}</b></a>`:'<div></div>')+(next?`<a class="nx" href="#${next.id}"><span>Next</span><b>${esc(next.title)}</b></a>`:'');
+  const hs=[...document.querySelectorAll('#body h2[id]')];
+  $('#toc').innerHTML=hs.length?'<div class="t">On this page</div>'+hs.map(x=>`<a href="#${x.id}" data-t="${x.id}">${esc(x.textContent)}</a>`).join(''):'';
+  document.body.classList.remove('open');
+  if(anchor){const el=document.getElementById(anchor); if(el) el.scrollIntoView();} else scrollTo(0,0);
+  spy();
+}
+function spy(){const hs=[...document.querySelectorAll('#body h2[id]')];let c=hs[0]?.id;for(const x of hs)if(x.getBoundingClientRect().top<120)c=x.id;document.querySelectorAll('#toc a').forEach(a=>a.classList.toggle('on',a.dataset.t===c))}
+async function load(){
+  try{
+    P=await (await fetch('pages.json',{cache:'no-cache'})).json();
+    await Promise.all(P.map(async(p,i)=>{p.i=i;byId[p.id]=p;const r=await fetch('pages/'+p.id+'.md',{cache:'no-cache'});render(p,r.ok?await r.text():'# '+p.title+'\n\nThis page is missing: pages/'+p.id+'.md')}));
+  }catch(e){$('#body').innerHTML='<h1>Couldn\'t load the wiki</h1><p>The pages are loaded from the <code>pages</code> folder, so the wiki has to be opened from a web server (not by double-clicking index.html).</p>';$('#navl').textContent='';return}
+  const groups=[...new Set(P.map(p=>p.group))];
+  $('#navl').innerHTML=groups.map(g=>'<div class="ng"><div class="nh"></div>'+P.filter(p=>p.group===g).map(p=>`<a href="#${p.id}" data-id="${p.id}"></a>`).join('')+'</div>').join('');
+  document.querySelectorAll('.ng').forEach((el,i)=>el.querySelector('.nh').textContent=groups[i]);
+  document.querySelectorAll('nav.side a').forEach(a=>a.textContent=byId[a.dataset.id].title);
+  show();
+}
+addEventListener('scroll',spy,{passive:true});
+addEventListener('hashchange',show);
+$('#menu').addEventListener('click',()=>document.body.classList.toggle('open'));
+$('#q').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();let n=0;
+  document.querySelectorAll('nav.side a').forEach(a=>{const p=byId[a.dataset.id];const hit=!q||p.title.toLowerCase().includes(q)||p.text.includes(q);a.classList.toggle('hide',!hit);if(hit)n++});
+  document.querySelectorAll('.ng').forEach(g=>g.style.display=[...g.querySelectorAll('a')].some(a=>!a.classList.contains('hide'))?'':'none');
+  $('#none').style.display=n?'none':'block'; if(q&&innerWidth<=820)document.body.classList.add('open');});
+load();
+}
+</script>
+</body>
+</html>
