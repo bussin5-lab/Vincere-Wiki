@@ -63,8 +63,7 @@ Only **canned food** can be eaten in space. Normal food, raw or cooked, is refus
 
 ### The rules up there
 
-- **No teleporting** to, from or around the moon: `/f home`, `/f warp`, `/home`, `/sethome`, `/spawn`, `/rtp`, `/tpa` and similar are all blocked. Ender pearls still work. Rockets are the only way up or down.
-- **No portals** on the moon, and you can't set your spawn there. If you die on the moon you respawn on Earth.
+- **No teleporting** to, from or around the moon: `/f home`, `/f warp`, `/home`, `/sethome`, `/spawn`, `/rtp`, `/tpa` and similar are all blocked. Rockets are the only way up or down.
 - **Claims are capped at 32 chunks** of moon per faction. You can't claim on or near the Helium-3 deposit.
 
 ## Helium-3
@@ -81,7 +80,7 @@ One Helium-3 deposit is active on the moon at a time. Its location is announced 
 | --- | --- | --- | --- |
 | Mon 19:00, Thu 19:00, Sat 15:00 | 20 minutes | Hold the zone 5 minutes | 8 hours of drilling, 6 cells |
 
-Times are Pacific. You get warnings 60, 15 and 5 minutes before each fight.
+Times are PST. You get warnings 60, 15 and 5 minutes before each fight.
 
 1. When the window opens, get your faction into the zone (20 blocks across from the crystal).
 2. The faction alone in the zone builds up time. If two factions are inside, it's **contested** and nobody gains.
