@@ -65,6 +65,11 @@
   "title": "Production lines"
  },
  {
+ "group": "Space",
+ "id": "space",
+ "title": "Space & the Moon"
+},
+ {
   "group": "Combat",
   "id": "combat-basics",
   "title": "Gun basics"
