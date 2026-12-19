@@ -38,6 +38,26 @@ Bullets pass through normal glass. Bulletproof glass (150 HP) stops them.
 
 Lockers, ammo crates, supply crates, weapon crates, hard cases and oil drums hold items like chests. In a claim only that faction can open them; others have to blow them open, and the contents spill out.
 
+## Wallpaper
+
+Wallpaper decorates interiors. Craft **4 paper + two dyes + a slime ball** for 8 rolls of one style, then hold a roll and right-click the side of any full block to paper that face. Sneak + left-click papered wall to peel it off and get the roll back. Breaking, pushing or blowing up the block drops its wallpaper.
+
+| Style | Dyes |
+| --- | --- |
+| Art Deco | black + yellow |
+| Sage Ogee | green + white |
+| Grey Petals | light gray + white |
+| Gold Rosette | yellow + white |
+| Distressed Teal | cyan + black |
+| Cream Damask | white + brown |
+| Charcoal Lattice | gray + black |
+| Orange Mosaic | orange + yellow |
+| Brown Damask | brown + black |
+| Silver Damask | gray + white |
+| Mustard Swirl | yellow + brown |
+| Green Scales | green + lime |
+| Crimson Damask | red + orange |
+
 ## Obstacles and decoration
 
 Jersey barriers, Czech hedgehogs, catwalks, grating, lights, pipes, cable trays, signs, server racks and a full Control Console. Razor wire slows anyone in it and cuts them every half second.
