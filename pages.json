@@ -64,6 +64,13 @@
   "id": "industry-lines",
   "title": "Production lines"
  },
+ {"group": "Industry Machines", "id": "machines-basics", "title": "Basics, metals & parts"},
+{"group": "Industry Machines", "id": "machines-resources", "title": "Resources, oil & power"},
+{"group": "Industry Machines", "id": "machines-storage", "title": "Storage & logistics"},
+{"group": "Industry Machines", "id": "machines-weapons", "title": "Guns, ammo & armour"},
+{"group": "Industry Machines", "id": "machines-tech", "title": "Electronics, missiles & defence"},
+{"group": "Industry Machines", "id": "machines-food", "title": "Food & farming"},
+{"group": "Industry Machines", "id": "machines-space", "title": "Space"},
  {
  "group": "Space",
  "id": "space",
